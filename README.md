@@ -9,3 +9,19 @@
   <a href="mailto:gh+md@alias.stangahh.dev"><img src="https://img.shields.io/badge/-GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/stangahh/"><img src="https://img.shields.io/badge/-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
+
+---
+
+I build things because something annoyed me: desk gadgets, game tools, developer tooling, and a few things still in private.
+
+- 🎛️ **[streamdeck-direct](https://github.com/stangahh/streamdeck-direct)**: run a Stream Deck without the Elgato app
+- 💀 **[poe-notifier](https://github.com/stangahh/poe-notifier)**: Path of Exile level-ups and deaths, posted to Discord
+- 🪓 **[Vale Master](https://github.com/stangahh/vale-master)**: a RuneLite minigame guide
+
+<p align="center">
+  <a href="https://github.com/sponsors/stangahh"><img src="https://img.shields.io/badge/-SPONSOR-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"/></a>
+</p>
+
+### Supporters
+
+Nobody yet. Be the first.
