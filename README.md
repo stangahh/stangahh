@@ -22,7 +22,3 @@ I build things because something annoyed me: desk gadgets, game tools, developer
 <p align="center">
   <a href="https://github.com/sponsors/stangahh"><img src="https://img.shields.io/badge/-SPONSOR-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"/></a>
 </p>
-
-### Supporters
-
-Nobody yet. Be the first.
