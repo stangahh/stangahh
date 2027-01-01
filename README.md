@@ -17,11 +17,8 @@ I build things because something annoyed me: desk gadgets, game tools, developer
 - 🎛️ **[streamdeck-direct](https://github.com/stangahh/streamdeck-direct)**: run a Stream Deck without the Elgato app
 - 💀 **[poe-notifier](https://github.com/stangahh/poe-notifier)**: Path of Exile level-ups and deaths, posted to Discord
 - 🪓 **[Vale Master](https://github.com/stangahh/vale-master)**: a RuneLite minigame guide
+- ⏱️ **[Caught Stuttering](https://github.com/stangahh/caught-stuttering)**: a RuneLite plugin that shows which plugin was busy when the game stuttered
 
 <p align="center">
   <a href="https://github.com/sponsors/stangahh"><img src="https://img.shields.io/badge/-SPONSOR-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"/></a>
 </p>
-
-### Supporters
-
-Nobody yet. Be the first.
